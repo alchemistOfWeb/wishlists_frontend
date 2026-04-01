@@ -11,3 +11,6 @@ export const createWishlist = (title: string) =>
 
 export const deleteWishlist = (id: number) =>
   client.delete(`/wishlist/${id}`)
+
+export const getFriendWishlists = (userId: number) =>
+  client.get(`/wishlist/friend/${userId}`)

@@ -7,4 +7,6 @@ export const ROUTES = {
   EVENTS: "/events",
   FRIENDS: "/friends",
   PROFILE: "/profile",
+  USER_PROFILE: "/users",
+  FRIEND_WISHLIST: "/friend-wishlist",
 }

@@ -14,6 +14,9 @@ import WishlistPage from "../pages/wishlist/WishlistPage"
 import EventsPage from "../pages/EventsPage"
 import FriendsPage from "../pages/FriendsPage"
 import ProfilePage from "../pages/ProfilePage"
+import UserProfilePage from "../pages/UserProfilePage"
+import FriendWishlistPage from "../pages/wishlist/FriendWishlistPage"
+
 
 export const router = createBrowserRouter([
   {
@@ -50,6 +53,15 @@ export const router = createBrowserRouter([
       {
         path: ROUTES.FRIENDS,
         element: <FriendsPage />,
+      },
+      {
+        path: `${ROUTES.USER_PROFILE}/:id`,
+        element: <UserProfilePage />,
+      },
+      
+      {
+        path: `${ROUTES.FRIEND_WISHLIST}/:id`,
+        element: <FriendWishlistPage />,
       },
       {
         path: ROUTES.PROFILE,
