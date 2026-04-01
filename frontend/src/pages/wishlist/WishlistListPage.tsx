@@ -38,12 +38,12 @@ const WishlistListPage = () => {
 
   return (
     <div className="container mt-4">
-      <h2>Wishlists</h2>
+      <h2>Списки желаний</h2>
 
       <div className="input-group mb-3">
         <input
           className="form-control"
-          placeholder="New wishlist"
+          placeholder="Новый список желаний"
           value={title}
           onChange={(e) =>
             setTitle(e.target.value)
@@ -54,7 +54,7 @@ const WishlistListPage = () => {
           className="btn btn-primary"
           onClick={handleCreate}
         >
-          Create
+          Создать
         </button>
       </div>
 
@@ -76,7 +76,7 @@ const WishlistListPage = () => {
                 handleDelete(wishlist.id)
               }
             >
-              Delete
+              Удалить
             </button>
           </div>
         ))}

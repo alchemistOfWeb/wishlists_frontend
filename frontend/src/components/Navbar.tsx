@@ -19,28 +19,28 @@ const Navbar = () => {
           className="nav-link"
           to={ROUTES.WISHLISTS}
         >
-          My Wishlists
+          Мои списки желаемого
         </Link>
 
         <Link
           className="nav-link"
           to={ROUTES.FRIENDS}
         >
-          Friends
+          Друзья
         </Link>
 
         <Link
           className="nav-link"
           to={ROUTES.EVENTS}
         >
-          Events
+          События
         </Link>
 
         <Link
           className="nav-link"
           to={ROUTES.PROFILE}
         >
-          Profile
+          Профиль
         </Link>
       </div>
 
@@ -48,7 +48,7 @@ const Navbar = () => {
         className="btn btn-outline-danger ms-auto"
         onClick={logout}
       >
-        Logout
+        Выйти
       </button>
     </nav>
   )
